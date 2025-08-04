@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Binary Converter & Arithmetic Web App</title>
+<link rel="stylesheet" href="App.css" />
+</head>
+<body>
+<header>
+    <h1>Binary Converter & Arithmetic Web App</h1>
+</header>
+
+<main>
+   
+    <section id="conversion-section">
+        <h2>Number Conversion</h2>
+        <form id="conversion-form" aria-label="Number Conversion">
+            <label for="number-input">Enter Number:</label>
+            <input type="text" id="number-input" placeholder="Decimal or Binary" aria-label="Number input"/>
+            <div class="buttons">
+                <button type="button" id="to-binary">Convert to Binary</button>
+                <button type="button" id="to-decimal">Convert to Decimal</button>
+            </div>
+        </form>
+        <div id="conversion-result" class="result" aria-live="polite"></div>
+    </section>
+
+
+    <section id="calculator-section">
+        <h2>Binary Arithmetic Calculator</h2>
+        <form id="calc-form" aria-label="Binary Calculator">
+            <label for="binary-expression">Enter Binary Expression:</label>
+            <input type="text" id="binary-expression" placeholder="e.g., (1010 + 0101) × 10" aria-label="Binary expression"/>
+            <div class="buttons">
+                <button type="button" id="add-btn">Add (+)</button>
+                <button type="button" id="subtract-btn">Subtract (-)</button>
+                <button type="button" id="multiply-btn">Multiply (×)</button>
+            </div>
+            <button type="button" id="calculate-btn">Calculate</button>
+        </form>
+        <div id="calc-result" class="result" aria-live="polite"></div>
+    </section>
+
+
+    <section id="ascii-table-section">
+        <h2>ASCII Character Table</h2>
+        <div class="table-container" aria-label="ASCII Character Table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Binary Code</th>
+                        <th>HTML Number</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+             
+                    <tr>
+                        <td>0</td>
+                        <td>00110000</td>
+                        <td>&#48;</td>
+                        <td>Digit Zero</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>00110001</td>
+                        <td>&#49;</td>
+                        <td>Digit One</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>00110010</td>
+                        <td>&#50;</td>
+                        <td>Digit Two</td>
+                    </tr>
+                    <tr>
+                        <td>a</td>
+                        <td>01100001</td>
+                        <td>&#97;</td>
+                        <td>Lowercase a</td>
+                    </tr>
+                    <tr>
+                        <td>b</td>
+                        <td>01100010</td>
+                        <td>&#98;</td>
+                        <td>Lowercase b</td>
+                    </tr>
+                    <tr>
+                        <td>A</td>
+                        <td>01000001</td>
+                        <td>&#65;</td>
+                        <td>Uppercase A</td>
+                    </tr>
+                    <tr>
+                        <td>B</td>
+                        <td>01000010</td>
+                        <td>&#66;</td>
+                        <td>Uppercase B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2024 Your Name</p>
+</footer>
+
+<script src="App.js"></script>
+</body>
+</html>
